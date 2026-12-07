@@ -1,6 +1,6 @@
 # Simon Says – Arduino Memory Game
 **Course:** COMP 120 – Project 2  
-**Group Members:** Dexter, [First Name 2], [First Name 3]  
+**Group Members:** Stefan, Dexter, George, Brandon  
 
 An interactive electronic memory game built on an **Arduino Uno** using two LEDs, two pushbuttons, and a piezo buzzer. The Arduino generates an expanding random sequence of Left and Right audio-visual cues that the player must memorize and repeat within a 3-second time limit per input.
 
